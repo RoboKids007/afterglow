@@ -1,0 +1,12 @@
+# Built by build.sh
+Afterglow.app/
+.DS_Store
+
+# Never upload keys or logins
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets*
+credentials*
