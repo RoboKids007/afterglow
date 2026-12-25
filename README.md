@@ -1,5 +1,7 @@
 # Afterglow
 
+Made by [RoboKids007](https://github.com/RoboKids007)
+
 A lyrics scene for the Mac that follows Spotify, also on the lock screen while the lid is open. Skip a song and the lyrics skip with it.
 
 - **Glowing lyrics**: the lines light up in time with the song.
@@ -43,7 +45,9 @@ It then sits in the menu bar.
 - Drawing over the lock screen and the trackpad pinch use private macOS features, so a macOS update may stop them working.
 - Lyrics are looked up online by song: [AMLL TTML DB](https://github.com/amll-dev/amll-ttml-db), Better Lyrics and [LRCLIB](https://lrclib.net). The song's name is sent to them; no lyrics are stored in this repository.
 
-## Credits
+## License and credits
+
+Afterglow is free to use, change and share under the [MIT License](LICENSE). Copyright (c) 2026 RoboKids007. Please keep the name and the license with any copy.
 
 The walking and running animations are by Malfu and McVader, under the MIT License. See [Animations/CREDITS.txt](Animations/CREDITS.txt).
 

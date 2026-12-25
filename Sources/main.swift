@@ -284,6 +284,7 @@ final class App: NSObject, NSApplicationDelegate, NSMenuDelegate {
         add(m, "Lyrics earlier", #selector(shift), false, "0.1")
         add(m, String(format: "Lyrics later (now %+.1f s)", d.double(forKey: "offset")), #selector(shift), false, "-0.1")
         m.addItem(.separator())
+        m.addItem(withTitle: "Made by RoboKids007", action: nil, keyEquivalent: "")
         m.addItem(withTitle: "Quit Afterglow", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
     }
     func add(_ m: NSMenu, _ t: String, _ a: Selector, _ on: Bool, _ v: String) {

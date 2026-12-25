@@ -77,5 +77,6 @@ Builds, runs all 12 groups of checks at the same time (about 1 to 2 minutes), pr
 - **Private macOS features** (SkyLight for the lock screen, MultitouchSupport for pinch) are looked up with `dlsym`. Keep every one optional, so that a macOS update hides a feature instead of crashing the app.
 - **Never write to `~/Library/Application Support/minecraft`.**
 - **Never commit** Minecraft textures, worlds or jars, lyrics, or keys.
+- **Keep `LICENSE`** and the name RoboKids007 in it, in the README and in the menu.
 - **Keep `Animations/CREDITS.txt`** and the credit shown in the scene. The MIT License asks for the notice.
 - Every build is signed locally, so macOS may ask for permissions again afterwards.
