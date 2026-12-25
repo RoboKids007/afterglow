@@ -10,13 +10,20 @@ A lyrics scene for the Mac that follows Spotify, also on the lock screen while t
 - A Mac with Apple silicon and macOS 15 or later (made and tested on macOS 26)
 - The Spotify app
 - Apple's Command Line Tools: `xcode-select --install`
-- For the block world's textures: Minecraft Java Edition, installed on the same Mac
+- Optional: Minecraft Java Edition on the same Mac, for real textures and walks through your own world. Without it, Afterglow paints its own blocks.
 
 No Spotify API key is needed. Afterglow asks the Spotify app on your Mac what is playing; macOS asks for your permission the first time.
 
-## Build and open
+## Install
+
+- **New to Terminal?** Follow [INSTALL.md](INSTALL.md), step by step.
+- **Using Claude Code?** Ask it to read [CLAUDE.md](CLAUDE.md) and set Afterglow up for you.
+
+The short version:
 
 ```sh
+git clone https://github.com/RoboKids007/afterglow.git
+cd afterglow
 ./build.sh
 open Afterglow.app
 ```
@@ -32,7 +39,7 @@ It then sits in the menu bar.
 
 ## Good to know
 
-- Minecraft's textures and worlds are **not** in this repository. They are read from your own copy when the app runs, and your saved worlds are never changed.
+- Minecraft's textures and worlds are **not** in this repository. If you have the game, they are read from your own copy when the app runs, and your saved worlds are never changed.
 - Drawing over the lock screen and the trackpad pinch use private macOS features, so a macOS update may stop them working.
 - Lyrics are looked up online by song: [AMLL TTML DB](https://github.com/amll-dev/amll-ttml-db), Better Lyrics and [LRCLIB](https://lrclib.net). The song's name is sent to them; no lyrics are stored in this repository.
 

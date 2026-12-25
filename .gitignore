@@ -10,3 +10,6 @@ Afterglow.app/
 *.p12
 secrets*
 credentials*
+
+# Made by check.sh
+.checks/
